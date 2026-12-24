@@ -2,6 +2,7 @@
   "name": "reel-studio",
   "version": "1.0.0",
   "private": true,
+  "license": "MIT",
   "type": "module",
   "description": "Local web app that plans, makes and exports Instagram reels, carousels and posts.",
   "scripts": {

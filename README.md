@@ -35,3 +35,6 @@ The app listens on `127.0.0.1` only and has no login. Don't open it to a network
 
 ## Credits
 Pictures and sounds: `lib/real-art/SOURCES.md` and `lib/ride-art/README.md`. Some need a credit in your caption; the app adds it. Fonts: Montserrat, Manrope and Newsreader (SIL Open Font License). 3D: three.js (MIT).
+
+## Licence
+The code is under the MIT License (see `LICENSE`). The pictures, sounds, fonts and three.js keep their own licences, listed under Credits.
