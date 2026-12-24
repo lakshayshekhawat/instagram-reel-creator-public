@@ -1,0 +1,54 @@
+{
+  "id": "handwritten-vlog",
+  "bestFor": "Personal, diary-style reels from your clips.",
+  "builtin": true,
+  "category": "standard",
+  "mediaMode": "media",
+  "name": "Handwritten Vlog",
+  "description": "Your footage like a page from a diary: soft serif captions, with the word that matters scribbled over them in handwriting.",
+  "palette": {
+    "bg": "#1c1713",
+    "primaryText": "#FFFDF8",
+    "accent": "#ff7a59",
+    "outline": "#1c1713",
+    "cardBg": "#fffaf0",
+    "cardText": "#231c19",
+    "cardBorder": "#ff7a59"
+  },
+  "typography": {
+    "displayFont": "Newsreader",
+    "bodyFont": "Newsreader",
+    "uppercaseHeadlines": false,
+    "captionStyle": "handwritten",
+    "captionPosition": "lower-third",
+    "captionSizePx": 68
+  },
+  "pacing": {
+    "hookDurationSec": 1.8,
+    "minShotSec": 1.4,
+    "maxShotSec": 3,
+    "punchIn": true,
+    "photoMotion": "pan-right",
+    "transitionStyle": "hard-cut"
+  },
+  "cards": {
+    "variant": "paper-grid",
+    "types": [
+      "hook",
+      "chapter",
+      "stat",
+      "takeaway"
+    ],
+    "position": "upper"
+  },
+  "colorGrade": "eq=contrast=1.03:saturation=1.06:gamma=1.03",
+  "audio": {
+    "maxSfx": 6,
+    "musicDuckVolume": 0.22
+  },
+  "rules": [
+    "Personal and warm: sounds like a diary, never like an advert",
+    "Let one honest moment hold a little longer",
+    "One scribbled word per caption: the word that carries the feeling"
+  ]
+}

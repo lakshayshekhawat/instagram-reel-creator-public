@@ -1,0 +1,54 @@
+{
+  "id": "loud-zine",
+  "bestFor": "Hot takes and fast, punchy gym reels.",
+  "builtin": true,
+  "category": "standard",
+  "mediaMode": "media",
+  "name": "Loud Zine",
+  "description": "Cut-out block letters slapped over fast footage, like a punk zine. For hot takes, gym days and jokes.",
+  "palette": {
+    "bg": "#16120f",
+    "primaryText": "#16120f",
+    "accent": "#e3262e",
+    "outline": "#16120f",
+    "cardBg": "#ffd23d",
+    "cardText": "#16120f",
+    "cardBorder": "#e3262e"
+  },
+  "typography": {
+    "displayFont": "Impact",
+    "bodyFont": "Impact",
+    "uppercaseHeadlines": true,
+    "captionStyle": "zine",
+    "captionPosition": "lower-third",
+    "captionSizePx": 66
+  },
+  "pacing": {
+    "hookDurationSec": 1.4,
+    "minShotSec": 0.8,
+    "maxShotSec": 2,
+    "punchIn": true,
+    "photoMotion": "zoom-in",
+    "transitionStyle": "hard-cut"
+  },
+  "cards": {
+    "variant": "paper-grid",
+    "types": [
+      "hook",
+      "chapter",
+      "stat",
+      "takeaway"
+    ],
+    "position": "upper"
+  },
+  "colorGrade": "eq=contrast=1.2:saturation=1.3:gamma=0.98",
+  "audio": {
+    "maxSfx": 6,
+    "musicDuckVolume": 0.22
+  },
+  "rules": [
+    "Fast and cheeky: most shots under 1.5 seconds",
+    "Hook is a hot take or a dare",
+    "2-4 words on screen at a time"
+  ]
+}

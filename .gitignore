@@ -1,0 +1,22 @@
+# Keys and everything you make stay on your computer
+.env
+.env.*
+storage/*
+!storage/styles/
+storage/styles/*
+!storage/styles/*/
+storage/styles/*/*
+!storage/styles/*/style.json
+!storage/styles/*/tokens.css
+final export/
+refs/
+raw/
+sfx/
+
+node_modules/
+.voice-clone-venv/
+python/models/
+__pycache__/
+*.pyc
+*.log
+.playwright-mcp/

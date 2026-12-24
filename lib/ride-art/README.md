@@ -1,0 +1,1 @@
+Ride pictures: Noto Emoji 3D by Google, https://googlefonts.github.io/noto-emoji-files/, licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changed: trimmed, turned to face right, enlarged, sharpened. Every post that shows one needs the credit in `lib/emoji.mjs`.

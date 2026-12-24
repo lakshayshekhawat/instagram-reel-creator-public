@@ -1,0 +1,55 @@
+{
+  "id": "paper-cut-slides",
+  "bestFor": "Carousels that match your paper-cut reels.",
+  "builtin": true,
+  "category": "standard",
+  "mediaMode": "character",
+  "slidesOnly": true,
+  "name": "Paper-Cut Slides",
+  "description": "The look of your paper-cut reels as swipe slides: your cutout with its real face and clothes, photographed places, real objects, pinned posters and labels.",
+  "palette": {
+    "bg": "#efe6d6",
+    "primaryText": "#1d1a17",
+    "accent": "#d3201f",
+    "outline": "#fffdf8",
+    "cardBg": "#fbf3e0",
+    "cardText": "#1d1a17",
+    "cardBorder": "#ffd94a"
+  },
+  "typography": {
+    "displayFont": "Montserrat",
+    "bodyFont": "Montserrat",
+    "uppercaseHeadlines": false,
+    "captionStyle": "tape-top",
+    "captionPosition": "top",
+    "captionSizePx": 46
+  },
+  "pacing": {
+    "hookDurationSec": 1.8,
+    "minShotSec": 1.4,
+    "maxShotSec": 2.8,
+    "punchIn": false,
+    "photoMotion": "zoom-in",
+    "transitionStyle": "hard-cut"
+  },
+  "cards": {
+    "variant": "real-places",
+    "types": [
+      "hook",
+      "chapter",
+      "stat",
+      "takeaway"
+    ],
+    "position": "upper"
+  },
+  "colorGrade": "",
+  "audio": {
+    "maxSfx": 6,
+    "musicDuckVolume": 0.22
+  },
+  "rules": [
+    "One main thing per slide, big and clear, with empty space around it",
+    "Slide 1 is calm: the cutout, a plain background and one poster",
+    "Real photographed objects act out the line; text never covers the face"
+  ]
+}
